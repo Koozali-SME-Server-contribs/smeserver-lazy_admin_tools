@@ -1,0 +1,20 @@
+#  User     : Must be an existing account on the server. The wildcards * and ?
+#             are recognized.
+#  Status   : Either 'enabled' or 'disabled'. Default is 'disabled'.
+#  DelDups  : Delete duplicates. Use 'yes' or 'no'. Default is 'no'.
+#  LogLevel : Amount of log info. Use 'none', 'some' or 'lots'. Default is
+#             'some'.
+#  Mode     : Set 'normal' or 'geek' mode. Default is 'normal'.
+#
+#  @ Mandatory field
+#
+#---------------------------------------------------,
+# User@       |Status    |DelDups |LogLevel |Mode   |
+#---------------------------------------------------'
+ *            |enabled   |yes     |none     |normal
+class199?     |disabled
+michiel       |enabled   |yes     |none     |geek
+marco         |enabled   |yes     |some     |normal
+susanne       |disabled
+nathalie|disabled
+ejo|enabled|||geek

@@ -1,0 +1,12 @@
+#  users      : Must be an existing account on the server.
+#                Wildcards (* and ?) are accepted.
+#  pptpaccess : Either 'on' or 'off'.
+#
+#  @ Mandatory field
+#
+#-------------------------,
+# User@      |PPTPaccess@ |
+#-------------------------'
+*            | off
+michiel      | on
+ejo          | on

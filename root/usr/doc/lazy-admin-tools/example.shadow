@@ -1,0 +1,10 @@
+#  User        : Must contain only lower-case letters, numbers, hyphens, periods
+#                and underscores, and should start with a lower-case letter.
+#                Wildcards (* and ?) can only be used to delete users!
+#  EncPassword : Encrypted password in the /etc/shadow file for this user
+#  @ Mandatory field
+#
+#-------------------,
+# User@ |EncPasswd@ |
+#-------------------,
+nathalie|gsdt42r5tdsf   

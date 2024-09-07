@@ -1,0 +1,17 @@
+#  Domainname  : Should contain one or more letters, numbers, periods and
+#                minus signs.
+#                Wildcards (* and ?) can only be used to delete domainnames!
+#  Desription  : Free text description of the domain.
+#  I-bay       : Location where the content for the website can be found.
+#                Must be a valid ibay-name. Otherwise the primary website
+#                of the server is assumed.
+#
+#  @ Mandatory field
+#
+#------------------------------------------------------------------,
+# Domainname@       |Description              |I-bay               |
+#------------------------------------------------------------------'
+hogwarts.net        |Wizards network          |Vault
+azkaban.org
+delete.me*
+delet?.me2

@@ -1,0 +1,14 @@
+#  UserName      : Must be an existing account on the server.
+#  Pseudonym1..n : Must contain only lower-case letters, numbers, hyphens,
+#                  periods and underscores, and should start with a lower-case
+#                  letter.
+#
+#  @ Mandatory field
+#
+#-------------------------------------------------------------------------------,
+# UserName@   |Pseudonym1@  |Pseudonym2   |Pseudonym3   | etc...                |
+#-------------------------------------------------------------------------------'
+marco         | sales       | support     |info
+root          | abuse       | noc         | security    | hostmaster | sysadmin
+root          | www | webmaster
+michiel | michiel.blotwijk
